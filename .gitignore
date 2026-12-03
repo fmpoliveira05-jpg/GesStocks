@@ -1,0 +1,8 @@
+# Visual Studio: pastas geradas ao compilar
+bin/
+obj/
+.vs/
+*.user
+
+# Registo de erros criado ao executar
+erros.log

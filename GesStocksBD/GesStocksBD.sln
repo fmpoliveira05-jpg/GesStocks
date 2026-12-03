@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GesStocksBD", "GesStocksBD\GesStocksBD.csproj", "{176606EF-3117-4F19-B217-C47987F6FFD7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{176606EF-3117-4F19-B217-C47987F6FFD7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{176606EF-3117-4F19-B217-C47987F6FFD7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{176606EF-3117-4F19-B217-C47987F6FFD7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{176606EF-3117-4F19-B217-C47987F6FFD7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {081E42D4-E83D-471A-9B9D-1835A53FB54E}
+	EndGlobalSection
+EndGlobal
